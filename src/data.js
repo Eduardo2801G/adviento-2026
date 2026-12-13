@@ -1,0 +1,27 @@
+// [emoji, título, tipo, texto] — mensajes por defecto de cada día
+export const MESSAGES = [
+["💌","Una razón para sonreír","Un mensajito","Si hoy necesitas una razón para sonreír, aquí tienes una: haces que mis días sean más bonitos con solo existir. ♡"],
+["🧸","Un abrazo pendiente","Vale especial","Este vale se puede canjear por un abrazo largo, de esos en los que el mundo se queda quietito por un momento."],
+["🏡","Mi lugar favorito","Un recordatorio","No importa dónde estemos; cuando estoy contigo, siempre siento que estoy en mi lugar favorito."],
+["📸","Un recuerdo bonito","Un pensamiento","Hoy quiero que recuerdes uno de nuestros momentos felices. Guárdalo cerquita del corazón, como yo guardo cada recuerdo contigo."],
+["🍓","Día de consentirte","Una promesa","Hoy te toca recibir muchos mimos, palabras bonitas y toda la paciencia del mundo. Te mereces cosas preciosas."],
+["🎶","Una canción para ti","Un detalle","Elige una canción que te recuerde a nosotros y escúchala pensando en que, aunque no esté a tu lado en este instante, te llevo conmigo."],
+["⭐","Un deseo navideño","Un deseo","Deseo que nunca te falten motivos para reír, sueños que te ilusionen y personas que te quieran bonito. Yo quiero seguir siendo una de ellas."],
+["💋","Un besito","Vale especial","Canjeable por un besito en la frente, uno en la nariz y todos los que hagan falta para sacarte una sonrisa."],
+["🎀","Eres especial","Un recordatorio","No tienes que hacer nada extraordinario para ser especial. Me encanta tu forma de ser, incluso en los días más sencillos."],
+["☕","Una cita pendiente","Un plan","Tenemos una cita pendiente: algo rico para comer, una conversación sin mirar el reloj y muchas risas."],
+["🌷","Un mini poema","Unas palabras","Entre luces y diciembre, entre estrellas y emoción, qué bonito es encontrarte y llevarte en el corazón."],
+["🎁","Mitad del camino","Una sorpresa","¡Llegamos al día 12! La Navidad se acerca y todavía quedan muchas sorpresitas. Gracias por compartir este diciembre conmigo. ♡"],
+["🍿","Un día de película","Un plan","Hoy la misión es elegir una película, preparar algo rico y disfrutar de una noche tranquila juntitos."],
+["💗","Mi persona favorita","Un mensajito","Entre tantas personas en este mundo, qué suerte la mía de coincidir contigo y construir recuerdos a tu lado."],
+["🌙","Un deseo secreto","Un deseo","Ojalá podamos seguir celebrando pequeñas cosas, cumpliendo sueños y encontrando magia en los días normales."],
+["🍬","Un día de dulzura","Un detalle","Te mando una bolsita imaginaria llena de dulces, abrazos y palabras bonitas. ¡Prohibido devolverla!"],
+["🫶","Gracias por estar","Un agradecimiento","Gracias por tu cariño, por tu tiempo y por cada pequeño detalle. A veces no lo digo suficiente, pero lo valoro muchísimo."],
+["🧣","Un abrazo de invierno","Vale especial","Canjeable por un abrazo calentito, una mantita compartida y un ratito sin preocupaciones."],
+["📖","Nuestro próximo recuerdo","Una promesa","Todavía nos esperan muchísimas primeras veces, lugares por conocer y recuerdos por crear. Qué emoción pensar en todo eso."],
+["🪄","Un poquito de magia","Un deseo","Que la magia de diciembre te acompañe incluso cuando termine la Navidad. Mereces días llenos de luz."],
+["❤️","Te elijo","Un recordatorio","En los días fáciles y en los complicados, quiero seguir eligiendo cuidarnos, escucharnos y querernos bonito."],
+["🔔","Cuenta regresiva","Una sorpresa","¡Faltan poquitos días! Espero que cada ventanita te haya regalado aunque sea una sonrisa."],
+["🎄","La víspera","Un abrazo","Mañana es Navidad. Hoy quiero recordarte que uno de mis regalos favoritos es tenerte en mi vida."],
+["🎅🏻","Feliz Navidad","La sorpresa final","¡Feliz Navidad, mi amor! 🎄❤️ Que esta fecha nos recuerde lo bonito que es compartir, agradecer y crear momentos juntos. Este calendario termina aquí, pero todas las cosas lindas que quiero vivir contigo apenas siguen comenzando. Te quiero muchísimo. ♡"]
+]
